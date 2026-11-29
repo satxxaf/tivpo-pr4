@@ -1,0 +1,15 @@
+openjdk17/
+**/openjdk17/
+build/
+**/build/
+.gradle/
+**/.gradle/
+.idea/
+**/.idea/
+__pycache__/
+**/__pycache__/
+.pytest_cache/
+**/.pytest_cache/
+htmlcov/
+**/htmlcov/
+.coverage

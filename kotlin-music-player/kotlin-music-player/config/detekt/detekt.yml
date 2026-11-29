@@ -1,0 +1,5 @@
+# Дополнение к конфигурации detekt по умолчанию (buildUponDefaultConfig = true).
+# Правило UnusedImports в detekt 1.23 по умолчанию выключено, включаем его явно.
+style:
+  UnusedImports:
+    active: true

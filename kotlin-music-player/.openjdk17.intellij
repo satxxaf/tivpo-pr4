@@ -1,0 +1,31 @@
+{
+  "vendor": "Oracle",
+  "product": "OpenJDK",
+  "eol": true,
+  "jdk_version_major": 17,
+  "jdk_version": "17.0.2",
+  "suggested_sdk_name": "openjdk-17",
+  "shared_index_aliases": [
+    "openjdk-17.0.2",
+    "openjdk-17",
+    "17.0.2",
+    "17"
+  ],
+  "packages": [
+    {
+      "os": "windows",
+      "arch": "x86_64",
+      "version": "17.0.2",
+      "url": "https://download.java.net/java/GA/jdk17.0.2/dfd4a8d0985749f896bed50d7138ee7f/8/GPL/openjdk-17.0.2_windows-x64_bin.zip",
+      "package_type": "zip",
+      "unpack_prefix_filter": "jdk-17.0.2",
+      "package_root_prefix": "jdk-17.0.2",
+      "package_to_java_home_prefix": "",
+      "archive_file_name": "openjdk-17.0.2_windows-x64_bin.zip",
+      "install_folder_name": "openjdk-17.0.2",
+      "archive_size": 186216309,
+      "unpacked_size": 308815237,
+      "sha256": "b2208206bda47f2e0c971a39e057a5ec32c40b503d71e486790cb728d926b615"
+    }
+  ]
+}
